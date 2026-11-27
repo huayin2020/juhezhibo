@@ -3,5 +3,9 @@
 { "address":"jsonyangshizhibo.txt","xinimg":"https://i.imgs.ovh/2026/09/06/e04a9c7b9e68f8283343a006919f41da.png","Number":"15","title":"中央电视台"},
 { "address":"jsonweishizhibo.txt","xinimg":"https://i.imgs.ovh/2026/09/06/065d673af6aabdc1c5c84613470ff1a8.webp","Number":"16","title":"卫视频道"},
 { "address":"jsondifangzhibo.txt","xinimg":"http://cdn.gcufbd.top/img/weishi.jpg","Number":"16","title":"地方电视台"},
+{ "address":"http://api.vipmisss.com:81/mf/jsonkawayi.txt","xinimg":"http://cdn.gcufbd.top/img/kawayi.jpg","Number":"132","title":"\u5361\u54C7\u4F0A"}, 
+{ "address":"http://api.vipmisss.com:81/mf/jsonmihu.txt","xinimg":"http://cdn.gcufbd.top/img/mihu.jpg","Number":"129","title":"\u54AA\u72D0"}, 
+{ "address":"http://api.vipmisss.com:81/mf/jsonhuahudie.txt","xinimg":"http://cdn.gcufbd.top/img/huahudie.jpg","Number":"135","title":"\u82B1\u8774\u8776"}, 
+{ "address":"http://api.vipmisss.com:81/mf/jsonmitao.txt","xinimg":"http://cdn.gcufbd.top/img/mitao.jpg","Number":"128","title":"\u871C\u6843"}, 
 ] 
 }
