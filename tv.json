@@ -1,1 +1,25 @@
-
+{
+  "spider": "https://qist.wyfc.qzz.io/jar/spider.jar;md5;8deffa678a240a19633bc959339da188",
+  "wallpaper": "https://wallpaper-1tg.pages.dev/",
+  "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
+  "sites": [
+    {"key": "drpy_js_豆瓣","name": "搜索 • 豆瓣","type": 3,"api": "https://qist.wyfc.qzz.io/js/豆瓣.js","searchable": 1,"quickSearch": 0,"changeable": 0},
+    {"key": "配置中心","name": "配置 • 中心","type": 3,"api": "csp_Config","searchable": 0,"changeable": 0,"indexs": 0,"style": {"type": "rect","ratio": 1.597}},
+    {"key": "本地","name": "本地 • 视频","type": 3,"api": "csp_LocalFile"},
+    {"key": "百度网盘","name": "百度 • 网盘","type": 3,"api": "csp_PanBaidu","searchable": 0,"filterable": 0,"changeable": 0,"style": {"type": "list","ratio": 1.433}},
+    {"key": "盘搜","name": "盘搜 • 搜索","type": 3,"api": "csp_PanSou","searchable": 1,"quickSearch": 0,"filterable": 0,"timeout": 60},
+    {"key": "酷乐","name": "酷乐 • 搜索","type": 3,"api": "csp_KuLe","searchable": 1,"quickSearch": 0,"filterable": 0,"timeout": 60},
+    {"key": "drpy_js_蜻蜓FM","name": "广播 • 蜻蜓FM","type": 3,"api": "https://qist.wyfc.qzz.io/js/蜻蜓FM.js","changeable": 0},
+    {"key": "drpy_js_博看听书","name": "听书 • 博看听书","type": 3,"api": "https://qist.wyfc.qzz.io/js/博看听书.js","changeable": 0,"style": {"type": "rect","ratio": 1}},
+    {"key": "drpy_js_酷6网","name": "聚合 • 酷6网","type": 3,"api": "https://qist.wyfc.qzz.io/js/酷6网.js","changeable": 0},
+    {"key": "drpy_js_网易公版影像","name": "聚合 • 网易公版","type": 3,"api": "./js/网易公版影像.js","changeable": 0,"style": {"type": "rect","ratio": 1.597}},
+    {"key": "push_agent","name": "手机｜推送","type": 3,"api": "csp_Push","searchable": 0,"filterable": 0,"changeable": 0}
+  ],
+  "doh": [
+    {"name": "Google","url": "https://dns.google/dns-query","ips": ["8.8.4.4","8.8.8.8"]},
+    {"name": "Cloudflare","url": "https://cloudflare-dns.com/dns-query","ips": ["1.1.1.1","1.0.0.1","2606:4700:4700::1111","2606:4700:4700::1001"]},
+    {"name": "AdGuard","url": "https://dns.adguard.com/dns-query","ips": ["94.140.14.140","94.140.14.141"]},
+    {"name": "DNSWatch","url": "https://resolver2.dns.watch/dns-query","ips": ["84.200.69.80","84.200.70.40"]},
+    {"name": "Quad9","url": "https://dns.quad9.net/dns-query","ips": ["9.9.9.9","149.112.112.112"]}
+  ],
+}
